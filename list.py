@@ -1,0 +1,12 @@
+x=["sigma apple",67,67.67,"sixseven",True]
+print("length of the list",len(x))
+print("first element",x[0])
+x.append("SixSeven")
+print("updated list",x)
+x.remove("sixseven")
+print("updated list",x)
+x.pop(3)
+print("updated list",x)
+x.reverse()
+print("updated list",x)
+print(x*67)
